@@ -23,7 +23,7 @@ Standard: +24 Monate ab Abschlussdatum.
 
 Dadurch sind Assets, die erfolgreich geprüft wurden, automatisch mit dem nächsten Prüftermin versehen.
 
-Workflow im Überblick
+ 3. Workflow im Überblick
 
 -Scheduler (z. B. Windows Task Scheduler oder cron) ruft regelmäßig das Script auf.
 
