@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:50:28
+Titel: Audit fällig: adipiscing elit proin (982547121-2)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 982547121-2
+Name: adipiscing elit proin
+Modell: blandit non
+Seriennummer: 79bfd454-34f7-4eb5-8873-aaf43cc63856
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Efeng
+Zugewiesen an: Linda Crawford
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/98
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

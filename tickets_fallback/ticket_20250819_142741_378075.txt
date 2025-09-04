@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:27:41
+Titel: Audit fällig: magna ac (992799439-7)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 992799439-7
+Name: magna ac
+Modell: eu orci mauris
+Seriennummer: 723cb029-3cc3-4fa1-ae81-46897e1b0cd5
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Charneca da Cotovia
+Zugewiesen an: Amanda Perkins
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/162
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

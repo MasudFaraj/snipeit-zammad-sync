@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:41:16
+Titel: Audit fällig: consequat varius integer ac (759833466-8)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 759833466-8
+Name: consequat varius integer ac
+Modell: pellentesque at nulla suspendisse
+Seriennummer: 52e75c85-f2dc-4346-8615-c4bef2675fb5
+Status: Pending Diagnostics
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Verin Artashat
+Zugewiesen an: Jonathan Dixon
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/194
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

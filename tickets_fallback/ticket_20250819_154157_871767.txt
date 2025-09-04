@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:41:57
+Titel: Audit fällig: dui vel sem (501758906-6)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 501758906-6
+Name: dui vel sem
+Modell: justo maecenas rhoncus aliquam
+Seriennummer: 60e9678e-026b-47c7-b7cb-dc00677aaed7
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Goz Béïda
+Zugewiesen an: Keith Barnes
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/110
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:08:49
+Titel: Audit fällig: amet erat nulla tempus (611870818-5)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 611870818-5
+Name: amet erat nulla tempus
+Modell: aenean auctor
+Seriennummer: db9552e3-13f9-40c4-9c2c-8bff3c4c0a89
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Oepula
+Zugewiesen an: Phyllis Foster
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/96
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

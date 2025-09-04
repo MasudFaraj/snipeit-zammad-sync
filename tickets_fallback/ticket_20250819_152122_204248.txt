@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:21:22
+Titel: Audit fällig: feugiat et eros vestibulum (906786221-5)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 906786221-5
+Name: feugiat et eros vestibulum
+Modell: dapibus dolor vel
+Seriennummer: 6f58dc1c-1eec-4a6a-89ce-54c0ca6d7ace
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Stepove
+Zugewiesen an: Janice Kim
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/176
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

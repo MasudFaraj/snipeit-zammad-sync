@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:21:26
+Titel: Audit fällig: eu mi nulla ac (867984064-5)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 867984064-5
+Name: eu mi nulla ac
+Modell: ridiculus mus vivamus vestibulum
+Seriennummer: 659b0fc6-7107-4be4-8478-836366c4e23c
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Hekou
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/85
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

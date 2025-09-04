@@ -1,0 +1,48 @@
+From: m.faraj@neusta.de
+To: m.faraj@neusta.de
+Subject: [AUDIT FÄLLIG] congue etiam justo (103809062-8)
+Date: Fri, 15 Aug 2025 15:48:41 +0000
+Content-Type: text/plain; charset=utf-8
+
+Hallo,
+
+ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 103809062-8
+Name: congue etiam justo
+ID: 190
+Modell: id massa id
+Seriennummer: 291a2ce5-c22e-4782-b4aa-ef147fccef40
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Chornyanka
+Zugewiesen an: Harold Rice
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+Überfällig seit: Unbekannt
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Zuweisung verifizieren
+☐ Audit in Snipe-IT durchführen
+
+LINKS:
+=====
+Asset anzeigen: http://localhost:8080/hardware/190
+Audit durchführen: http://localhost:8080/hardware/190/audit
+
+Mit freundlichen Grüßen,
+Ihr Snipe-IT Audit-System
+
+Automatisch erstellt am: 2025-08-15 15:48:41

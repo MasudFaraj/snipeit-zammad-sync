@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:08:43
+Titel: Audit fällig: pede ac diam cras (169662058-9)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 169662058-9
+Name: pede ac diam cras
+Modell: tincidunt lacus at velit vivamus
+Seriennummer: 22bac401-b902-4fa6-987c-27238e4982f1
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Xianglong
+Zugewiesen an: Christine Gonzales
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/167
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

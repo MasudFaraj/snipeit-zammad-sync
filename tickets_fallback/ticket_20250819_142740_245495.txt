@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:27:40
+Titel: Audit fällig: lorem id (453899036-1)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 453899036-1
+Name: lorem id
+Modell: ullamcorper augue a suscipit nulla
+Seriennummer: 2b8a3a33-23e4-4f7c-bfa2-cda5a4f161a7
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Bulqizë
+Zugewiesen an: Heather Welch
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/150
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

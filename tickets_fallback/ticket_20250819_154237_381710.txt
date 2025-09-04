@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:42:37
+Titel: Audit fällig: nisi eu orci mauris (255225792-5)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 255225792-5
+Name: nisi eu orci mauris
+Modell: tortor duis mattis egestas metus
+Seriennummer: 638497c0-4690-4872-b241-c15545806c8a
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Duraykīsh
+Zugewiesen an: Brian Franklin
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/87
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

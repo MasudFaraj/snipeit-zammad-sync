@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:09:53
+Titel: Audit fällig: nulla nisl nunc nisl (446611490-0)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 446611490-0
+Name: nulla nisl nunc nisl
+Modell: justo eu
+Seriennummer: fc437480-f186-49fa-87d3-bbea40c6f142
+Status: Pending Diagnostics
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Reguengos de Monsaraz
+Zugewiesen an: Katherine Frazier
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/181
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

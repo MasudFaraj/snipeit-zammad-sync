@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:18:23
+Titel: Audit fällig: morbi quis tortor id (710141467-2)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 710141467-2
+Name: morbi quis tortor id
+Modell: convallis tortor risus
+Seriennummer: 2837ab20-8f0d-4935-8a52-226392f2b1b0
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Shekou
+Zugewiesen an: Mildred Gibson
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-15', 'formatted': '2025-08-15'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/3
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

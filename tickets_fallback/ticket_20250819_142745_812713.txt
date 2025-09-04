@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:27:45
+Titel: Audit fällig: mollis molestie lorem quisque (057863524-0)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 057863524-0
+Name: mollis molestie lorem quisque
+Modell: donec semper sapien a libero
+Seriennummer: cb7572bc-d7ca-4b5b-903e-fc567c337e32
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Empangeni
+Zugewiesen an: Pamela Martin
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/76
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

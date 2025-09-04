@@ -1,0 +1,107 @@
+services:
+  zammad-postgresql:
+    image: postgres:13-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: zammad
+      POSTGRES_PASSWORD: zammad
+      POSTGRES_DB: zammad_production
+    volumes:
+      - postgresql-data:/var/lib/postgresql/data
+
+  zammad-memcached:
+    image: memcached:1.6-alpine
+    restart: unless-stopped
+    command: memcached -m 256M
+
+  zammad-elasticsearch:
+    image: elasticsearch:8.5.3
+    restart: unless-stopped
+    environment:
+      - discovery.type=single-node
+      - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
+      - xpack.security.enabled=false
+    volumes:
+      - elasticsearch-data:/usr/share/elasticsearch/data
+
+  zammad-railsserver:
+    image: zammad/zammad-docker-compose:zammad-postgresql-6.3.1-1
+    restart: unless-stopped
+    depends_on:
+      - zammad-postgresql
+      - zammad-memcached
+      - zammad-elasticsearch
+    environment:
+      MEMCACHE_SERVERS: zammad-memcached:11211
+      POSTGRESQL_USER: zammad
+      POSTGRESQL_PASS: zammad
+      POSTGRESQL_DB: zammad_production
+      POSTGRESQL_HOST: zammad-postgresql
+      ELASTICSEARCH_HOST: zammad-elasticsearch
+      ELASTICSEARCH_PORT: 9200
+    volumes:
+      - zammad-data:/opt/zammad
+    command: ["zammad", "run", "rails", "server"]
+
+  zammad-websocket:
+    image: zammad/zammad-docker-compose:zammad-postgresql-6.3.1-1
+    restart: unless-stopped
+    depends_on:
+      - zammad-railsserver
+    environment:
+      MEMCACHE_SERVERS: zammad-memcached:11211
+      POSTGRESQL_USER: zammad
+      POSTGRESQL_PASS: zammad
+      POSTGRESQL_DB: zammad_production
+      POSTGRESQL_HOST: zammad-postgresql
+      ELASTICSEARCH_HOST: zammad-elasticsearch
+      ELASTICSEARCH_PORT: 9200
+    volumes:
+      - zammad-data:/opt/zammad
+    command: ["zammad", "run", "websocket"]
+
+  zammad-scheduler:
+    image: zammad/zammad-docker-compose:zammad-postgresql-6.3.1-1
+    restart: unless-stopped
+    depends_on:
+      - zammad-railsserver
+    environment:
+      MEMCACHE_SERVERS: zammad-memcached:11211
+      POSTGRESQL_USER: zammad
+      POSTGRESQL_PASS: zammad
+      POSTGRESQL_DB: zammad_production
+      POSTGRESQL_HOST: zammad-postgresql
+      ELASTICSEARCH_HOST: zammad-elasticsearch
+      ELASTICSEARCH_PORT: 9200
+    volumes:
+      - zammad-data:/opt/zammad
+    command: ["zammad", "run", "scheduler"]
+
+  zammad-nginx:
+    image: zammad/zammad-docker-compose:zammad-postgresql-6.3.1-1
+    restart: unless-stopped
+    depends_on:
+      - zammad-railsserver
+    ports:
+      - "8081:8080"
+    environment:
+      MEMCACHE_SERVERS: zammad-memcached:11211
+      POSTGRESQL_USER: zammad
+      POSTGRESQL_PASS: zammad
+      POSTGRESQL_DB: zammad_production
+      POSTGRESQL_HOST: zammad-postgresql
+      ELASTICSEARCH_HOST: zammad-elasticsearch
+      ELASTICSEARCH_PORT: 9200
+    volumes:
+      - zammad-data:/opt/zammad
+    command: ["zammad", "run", "nginx"]
+
+volumes:
+  elasticsearch-data:
+    driver: local
+  postgresql-data:
+    driver: local
+  zammad-backup:
+    driver: local
+  zammad-data:
+    driver: local

@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:21:25
+Titel: Audit fällig: justo maecenas (524481245-9)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 524481245-9
+Name: justo maecenas
+Modell: ligula in lacus
+Seriennummer: b695a1c5-c4af-493e-8851-63aa41032c01
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Munggang
+Zugewiesen an: Michelle Riley
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/81
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

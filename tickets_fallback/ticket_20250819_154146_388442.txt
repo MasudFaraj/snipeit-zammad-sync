@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:41:46
+Titel: Audit fällig: id pretium (187554544-1)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 187554544-1
+Name: id pretium
+Modell: porttitor id consequat in consequat
+Seriennummer: b04f9655-5453-4003-b4ff-a2c04fb7cc14
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Sukasenang
+Zugewiesen an: Ernest Spencer
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/164
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

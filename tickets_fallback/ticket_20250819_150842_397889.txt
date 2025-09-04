@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:08:42
+Titel: Audit fällig: tempus semper est (937286949-X)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 937286949-X
+Name: tempus semper est
+Modell: id ligula suspendisse ornare
+Seriennummer: bad2fb72-05bf-4bd1-928e-4474f41bf61e
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: San Mariano
+Zugewiesen an: Antonio Jordan
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/155
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

@@ -1,0 +1,48 @@
+From: m.faraj@neusta.de
+To: m.faraj@neusta.de
+Subject: [AUDIT FÄLLIG] fringilla rhoncus mauris (364170641-6)
+Date: Fri, 15 Aug 2025 15:48:41 +0000
+Content-Type: text/plain; charset=utf-8
+
+Hallo,
+
+ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 364170641-6
+Name: fringilla rhoncus mauris
+ID: 171
+Modell: orci mauris lacinia
+Seriennummer: f3317f7a-8b58-4e6e-9c98-bb0990b48de2
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Abashiri
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+Überfällig seit: Unbekannt
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Zuweisung verifizieren
+☐ Audit in Snipe-IT durchführen
+
+LINKS:
+=====
+Asset anzeigen: http://localhost:8080/hardware/171
+Audit durchführen: http://localhost:8080/hardware/171/audit
+
+Mit freundlichen Grüßen,
+Ihr Snipe-IT Audit-System
+
+Automatisch erstellt am: 2025-08-15 15:48:41

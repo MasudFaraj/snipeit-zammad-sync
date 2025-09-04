@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:09:56
+Titel: Audit fällig: nulla ultrices (349567419-5)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 349567419-5
+Name: nulla ultrices
+Modell: est quam pharetra magna ac
+Seriennummer: 02bead54-767b-4f61-a085-5439aeaf1712
+Status: Pending Diagnostics
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Chonghe
+Zugewiesen an: Kathy Peterson
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/121
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

@@ -1,9 +1,11 @@
 .couscous
 .DS_Store
 .env
+integration.env
 .env.testing
 phpstan.neon
 .idea
+.vscode
 /bin/
 /bootstrap/compiled.php
 /node_modules
@@ -53,7 +55,7 @@ tests/coverage/*
 /storage/oauth-public.key
 logs/*
 *.cache
-
+*.pyc
 .vagrant
 *.log
 *.retry

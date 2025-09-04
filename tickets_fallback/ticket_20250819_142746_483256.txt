@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:27:46
+Titel: Audit fällig: amet sem fusce (998959453-8)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 998959453-8
+Name: amet sem fusce
+Modell: hendrerit at vulputate vitae
+Seriennummer: c6144e5d-0b64-44d1-bba5-0a7b0e3e78dc
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Tawau
+Zugewiesen an: Dorothy Simmons
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/83
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

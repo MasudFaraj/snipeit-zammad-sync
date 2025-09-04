@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:23:18
+Titel: Audit fällig: dui maecenas (524105876-1)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 524105876-1
+Name: dui maecenas
+Modell: pede ullamcorper augue
+Seriennummer: 
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Nabīnagar
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/200
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

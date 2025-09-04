@@ -1,0 +1,48 @@
+From: m.faraj@neusta.de
+To: m.faraj@neusta.de
+Subject: [AUDIT FÄLLIG] vel augue (147321108-5)
+Date: Fri, 15 Aug 2025 15:48:41 +0000
+Content-Type: text/plain; charset=utf-8
+
+Hallo,
+
+ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 147321108-5
+Name: vel augue
+ID: 192
+Modell: primis in faucibus orci luctus
+Seriennummer: 8873831c-2370-4fcc-bc23-a66a2a379151
+Status: Pending Diagnostics
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Novoarkhanhel’s’k
+Zugewiesen an: Patricia Nelson
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+Überfällig seit: Unbekannt
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Zuweisung verifizieren
+☐ Audit in Snipe-IT durchführen
+
+LINKS:
+=====
+Asset anzeigen: http://localhost:8080/hardware/192
+Audit durchführen: http://localhost:8080/hardware/192/audit
+
+Mit freundlichen Grüßen,
+Ihr Snipe-IT Audit-System
+
+Automatisch erstellt am: 2025-08-15 15:48:41

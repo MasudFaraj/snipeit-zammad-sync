@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:42:33
+Titel: Audit fällig: orci vehicula (118824344-6)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 118824344-6
+Name: orci vehicula
+Modell: eleifend luctus ultricies eu
+Seriennummer: 9e1a7fdc-e410-4369-8203-f170e5e749b0
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: North Vancouver
+Zugewiesen an: Michelle Hunt
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/84
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

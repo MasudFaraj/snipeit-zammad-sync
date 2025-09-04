@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:23:27
+Titel: Audit fällig: pede posuere nonummy (847767021-8)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 847767021-8
+Name: pede posuere nonummy
+Modell: interdum in ante vestibulum
+Seriennummer: 11515f0c-7d36-4938-9656-ae35be5aad59
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: ‘Ayn al Bayḑā
+Zugewiesen an: Thomas Dean
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/99
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

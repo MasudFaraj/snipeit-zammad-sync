@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:09:59
+Titel: Audit fällig: eget nunc donec quis (970882174-8)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 970882174-8
+Name: eget nunc donec quis
+Modell: massa id
+Seriennummer: 27aa8378-b0f4-4289-84a4-405da95c6147
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Daping
+Zugewiesen an: Bonnie Nelson
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-15', 'formatted': '2025-08-15'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/1
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:08:44
+Titel: Audit fällig: suscipit nulla (650783961-2)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 650783961-2
+Name: suscipit nulla
+Modell: viverra dapibus nulla suscipit ligula
+Seriennummer: aa2e2be0-9f07-4311-a402-a11b2a6ca0d8
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Xianxi
+Zugewiesen an: Catherine Gonzales
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/112
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

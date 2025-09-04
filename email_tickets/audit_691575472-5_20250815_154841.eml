@@ -1,0 +1,48 @@
+From: m.faraj@neusta.de
+To: m.faraj@neusta.de
+Subject: [AUDIT FÄLLIG] pede venenatis non (691575472-5)
+Date: Fri, 15 Aug 2025 15:48:41 +0000
+Content-Type: text/plain; charset=utf-8
+
+Hallo,
+
+ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 691575472-5
+Name: pede venenatis non
+ID: 118
+Modell: cursus id turpis integer
+Seriennummer: c8de4be3-fdc8-4d57-b1d8-26414ad341bf
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Berdyans’k
+Zugewiesen an: Rose Smith
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+Überfällig seit: Unbekannt
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Zuweisung verifizieren
+☐ Audit in Snipe-IT durchführen
+
+LINKS:
+=====
+Asset anzeigen: http://localhost:8080/hardware/118
+Audit durchführen: http://localhost:8080/hardware/118/audit
+
+Mit freundlichen Grüßen,
+Ihr Snipe-IT Audit-System
+
+Automatisch erstellt am: 2025-08-15 15:48:41

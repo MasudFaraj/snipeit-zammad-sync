@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-20 09:26:10
+Titel: Audit fällig: venenatis non (957728455-8)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 957728455-8
+Name: venenatis non
+Modell: vehicula condimentum
+Seriennummer: 8bbd2e80-6a66-4210-926d-6f45c896143a
+Status: Pending Diagnostics
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Rāwandūz
+Zugewiesen an: Richard Howell
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/123
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

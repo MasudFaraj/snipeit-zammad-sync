@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-20 09:26:11
+Titel: Audit fällig: leo odio (133207649-1)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 133207649-1
+Name: leo odio
+Modell: varius nulla facilisi
+Seriennummer: ccf578a6-e39c-45cf-a656-3a948922aee1
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Krajan Puru
+Zugewiesen an: Sara George
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/133
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

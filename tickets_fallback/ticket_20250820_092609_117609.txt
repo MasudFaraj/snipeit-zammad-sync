@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-20 09:26:09
+Titel: Audit fällig: lobortis est phasellus sit (924210851-0)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 924210851-0
+Name: lobortis est phasellus sit
+Modell: at velit eu
+Seriennummer: f6dfecd8-6e31-4f7a-ac69-7d78288b3c50
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Las Trojes
+Zugewiesen an: Sara Hayes
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/153
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

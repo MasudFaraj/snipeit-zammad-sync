@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:27:39
+Titel: Audit fällig: elementum eu (696680010-4)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 696680010-4
+Name: elementum eu
+Modell: purus aliquet at feugiat
+Seriennummer: da4f2d20-d589-4d67-99a5-ba1a91f89c67
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Kwali
+Zugewiesen an: Lois Sanders
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/147
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

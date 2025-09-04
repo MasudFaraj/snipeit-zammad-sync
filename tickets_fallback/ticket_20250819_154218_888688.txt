@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:42:18
+Titel: Audit fällig: eu interdum eu (184953647-3)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 184953647-3
+Name: eu interdum eu
+Modell: orci nullam molestie nibh in
+Seriennummer: bfdad967-af1e-4bbf-b456-eca3259120de
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Tosontsengel
+Zugewiesen an: Ashley Torres
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/135
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

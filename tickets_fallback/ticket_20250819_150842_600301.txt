@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:08:42
+Titel: Audit fällig: quam pharetra magna ac (624477386-1)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 624477386-1
+Name: quam pharetra magna ac
+Modell: platea dictumst
+Seriennummer: 6c1b81d0-0b44-4cfd-9a29-1abb81d6dd8b
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Wuyanquan
+Zugewiesen an: Gary Gutierrez
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/157
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

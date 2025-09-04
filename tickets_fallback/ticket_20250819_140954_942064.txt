@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:09:54
+Titel: Audit fällig: sagittis nam congue (446825369-X)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 446825369-X
+Name: sagittis nam congue
+Modell: lorem vitae mattis nibh
+Seriennummer: fd38d1eb-46bc-438c-a1f1-e3d46c7ab7ff
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Pogag
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/149
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

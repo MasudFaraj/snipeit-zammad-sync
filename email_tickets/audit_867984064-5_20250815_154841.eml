@@ -1,0 +1,48 @@
+From: m.faraj@neusta.de
+To: m.faraj@neusta.de
+Subject: [AUDIT FÄLLIG] eu mi nulla ac (867984064-5)
+Date: Fri, 15 Aug 2025 15:48:41 +0000
+Content-Type: text/plain; charset=utf-8
+
+Hallo,
+
+ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 867984064-5
+Name: eu mi nulla ac
+ID: 85
+Modell: ridiculus mus vivamus vestibulum
+Seriennummer: 659b0fc6-7107-4be4-8478-836366c4e23c
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Hekou
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+Überfällig seit: Unbekannt
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Zuweisung verifizieren
+☐ Audit in Snipe-IT durchführen
+
+LINKS:
+=====
+Asset anzeigen: http://localhost:8080/hardware/85
+Audit durchführen: http://localhost:8080/hardware/85/audit
+
+Mit freundlichen Grüßen,
+Ihr Snipe-IT Audit-System
+
+Automatisch erstellt am: 2025-08-15 15:48:41

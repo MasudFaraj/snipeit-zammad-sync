@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:21:24
+Titel: Audit fällig: pede justo eu (892497373-8)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 892497373-8
+Name: pede justo eu
+Modell: consectetuer adipiscing elit proin
+Seriennummer: b16407a3-9d08-421e-b386-ab93a838a67d
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Zaragoza
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/137
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

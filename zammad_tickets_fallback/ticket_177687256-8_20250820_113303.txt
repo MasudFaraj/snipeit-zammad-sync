@@ -1,0 +1,45 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Asset-Tag: 177687256-8
+Erstellt: 2025-08-20 11:33:03
+Titel: Audit fällig: libero nam (177687256-8)
+
+Inhalt:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 177687256-8
+Name: libero nam
+ID: 7
+Modell: interdum mauris
+Seriennummer: 17b3cf8d-fead-46f5-a8b0-49906bb90a00
+Status: Pending Diagnostics
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Pingle
+Zugewiesen an: Dennis Reynolds
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-20', 'formatted': '2025-08-20'}
+Audit überfällig seit: Unbekannt
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Zuweisung verifizieren
+☐ Audit in Snipe-IT durchführen
+
+LINKS:
+=====
+Asset in Snipe-IT: http://localhost:8080/hardware/7
+Audit durchführen: http://localhost:8080/hardware/7/audit
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.
+Erstellt am: 2025-08-20 11:33:03

@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:09:56
+Titel: Audit fällig: tortor duis (145992551-3)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 145992551-3
+Name: tortor duis
+Modell: quam a odio in
+Seriennummer: 2fb047a6-ff89-4d9d-bfe6-304acad6ef17
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Strelitsa
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/122
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

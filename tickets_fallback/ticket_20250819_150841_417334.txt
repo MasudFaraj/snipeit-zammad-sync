@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:08:41
+Titel: Audit fällig: sed lacus morbi (393164024-8)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 393164024-8
+Name: sed lacus morbi
+Modell: nibh fusce lacus purus
+Seriennummer: 79a0ca4b-0cfc-450b-8b99-91995e017d06
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Syamzha
+Zugewiesen an: Emily Roberts
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/145
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

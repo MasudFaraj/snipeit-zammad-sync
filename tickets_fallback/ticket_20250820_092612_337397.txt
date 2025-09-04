@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-20 09:26:12
+Titel: Audit fällig: posuere cubilia curae mauris (361952926-4)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 361952926-4
+Name: posuere cubilia curae mauris
+Modell: in magna bibendum imperdiet nullam
+Seriennummer: b3c36765-d42a-4c83-bc62-300bb07fde98
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Opatov
+Zugewiesen an: Martha Carter
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/88
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

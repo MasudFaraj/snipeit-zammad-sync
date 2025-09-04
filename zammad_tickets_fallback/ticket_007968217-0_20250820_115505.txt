@@ -1,0 +1,45 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Asset-Tag: 007968217-0
+Erstellt: 2025-08-20 11:55:05
+Titel: Audit fällig: convallis nulla neque (007968217-0)
+
+Inhalt:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 007968217-0
+Name: convallis nulla neque
+ID: 10
+Modell: duis mattis egestas metus aenean
+Seriennummer: 07540238-fb3c-4c8a-8e11-d43883ee4268
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Zoumaling
+Zugewiesen an: Mark Bennett
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-20', 'formatted': '2025-08-20'}
+Audit überfällig seit: Unbekannt
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Zuweisung verifizieren
+☐ Audit in Snipe-IT durchführen
+
+LINKS:
+=====
+Asset in Snipe-IT: http://localhost:8080/hardware/10
+Audit durchführen: http://localhost:8080/hardware/10/audit
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.
+Erstellt am: 2025-08-20 11:55:05

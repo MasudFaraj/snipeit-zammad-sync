@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:42:48
+Titel: Audit fällig: odio consequat varius (277787832-3)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 277787832-3
+Name: odio consequat varius
+Modell: posuere cubilia curae nulla
+Seriennummer: d6289b7b-4ed2-4ec8-a486-4cdd3591da21
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Kotabaru
+Zugewiesen an: Marie Henry
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/97
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

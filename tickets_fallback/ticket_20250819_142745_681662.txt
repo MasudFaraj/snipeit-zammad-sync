@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:27:45
+Titel: Audit fällig: volutpat dui maecenas (657518473-1)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 657518473-1
+Name: volutpat dui maecenas
+Modell: eu est congue
+Seriennummer: 1dd924ac-243a-42f7-af03-18e7074d2d8a
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Lyon
+Zugewiesen an: Joseph Mason
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/142
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

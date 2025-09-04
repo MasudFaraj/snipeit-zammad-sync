@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:09:54
+Titel: Audit fällig: pede lobortis ligula (697050795-5)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 697050795-5
+Name: pede lobortis ligula
+Modell: pede ac
+Seriennummer: a385ede0-c8e6-45cc-b125-be149bbc0271
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Porsgrunn
+Zugewiesen an: Linda Fernandez
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/195
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

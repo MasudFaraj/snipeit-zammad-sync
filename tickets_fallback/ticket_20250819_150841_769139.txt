@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:08:41
+Titel: Audit fällig: ut nunc vestibulum ante (767022282-4)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 767022282-4
+Name: ut nunc vestibulum ante
+Modell: maecenas tincidunt lacus at velit
+Seriennummer: f2721951-674f-42a6-a318-ebc4c2ad01d6
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Hukou
+Zugewiesen an: Jonathan Carroll
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/148
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

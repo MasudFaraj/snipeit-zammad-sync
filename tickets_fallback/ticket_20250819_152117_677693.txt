@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:21:17
+Titel: Audit fällig: ante ipsum (851596451-1)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 851596451-1
+Name: ante ipsum
+Modell: quam fringilla rhoncus
+Seriennummer: 57e10cfb-8811-4b3b-ac41-5af69cab6d31
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Aoluguya Ewenke Minzu
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/187
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

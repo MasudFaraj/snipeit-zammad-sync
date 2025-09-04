@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:50:26
+Titel: Audit fällig: cubilia curae donec pharetra (113885169-8)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 113885169-8
+Name: cubilia curae donec pharetra
+Modell: pede libero quis
+Seriennummer: 51df7750-55b9-43ee-ba42-4baf70209c96
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: El Crucero
+Zugewiesen an: Janice Mills
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/116
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

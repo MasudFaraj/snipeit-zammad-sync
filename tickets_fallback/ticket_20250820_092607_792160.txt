@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-20 09:26:07
+Titel: Audit fällig: dolor quis odio consequat (040550980-4)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 040550980-4
+Name: dolor quis odio consequat
+Modell: proin leo odio porttitor
+Seriennummer: 1685ce6c-7936-4563-925f-7f3b3b9c0a3d
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Nusajaya
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/189
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

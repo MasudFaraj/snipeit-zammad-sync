@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:18:16
+Titel: Audit fällig: rhoncus aliquet pulvinar (134899168-2)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 134899168-2
+Name: rhoncus aliquet pulvinar
+Modell: sed tristique in tempus
+Seriennummer: a53ca64f-9589-4c14-9f1f-9fbd7c130bf1
+Status: Undeployable
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Kopang Satu
+Zugewiesen an: Samuel Snyder
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/168
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

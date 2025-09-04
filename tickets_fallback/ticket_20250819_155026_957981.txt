@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 15:50:26
+Titel: Audit fällig: dapibus at diam (041974769-9)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 041974769-9
+Name: dapibus at diam
+Modell: ante ipsum primis in faucibus
+Seriennummer: b15d20dc-eed3-47a4-a83f-67229d154e95
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Kengkou
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/134
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

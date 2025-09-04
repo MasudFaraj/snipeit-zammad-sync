@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:27:43
+Titel: Audit fällig: ultrices enim lorem (192573987-2)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 192573987-2
+Name: ultrices enim lorem
+Modell: cras non velit
+Seriennummer: 7fa57f76-d4fe-4871-8296-20ecd1627acb
+Status: Ready to Deploy
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Zhongzhai
+Zugewiesen an: Nicht zugewiesen
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/113
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.

@@ -1,0 +1,45 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Asset-Tag: 242378972-6
+Erstellt: 2025-08-15 15:46:51
+Titel: Audit fällig: consectetuer adipiscing elit proin (242378972-6)
+
+Inhalt:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 242378972-6
+Name: consectetuer adipiscing elit proin
+ID: 182
+Modell: purus sit amet nulla quisque
+Seriennummer: 9c0affc9-3c66-4516-aea7-b1d847590c64
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Bang Lamung
+Zugewiesen an: Lois Sanchez
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+Audit überfällig seit: Unbekannt
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Zuweisung verifizieren
+☐ Audit in Snipe-IT durchführen
+
+LINKS:
+=====
+Asset in Snipe-IT: http://localhost:8080/hardware/182
+Audit durchführen: http://localhost:8080/hardware/182/audit
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.
+Erstellt am: 2025-08-15 15:46:51

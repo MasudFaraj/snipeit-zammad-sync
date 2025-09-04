@@ -1,0 +1,38 @@
+ZAMMAD TICKET FALLBACK
+==================================================
+Erstellt: 2025-08-19 14:27:49
+Titel: Audit fällig: praesent blandit lacinia (194809534-3)
+Kunde: m.faraj@neusta.de
+
+Beschreibung:
+Ein Asset ist für ein Audit fällig und muss überprüft werden.
+
+ASSET-INFORMATIONEN:
+==================
+Asset-Tag: 194809534-3
+Name: praesent blandit lacinia
+Modell: lacinia sapien quis libero
+Seriennummer: cb932a82-1853-40cc-b6c0-28bf3b4ea677
+Status: Lost
+
+STANDORT & ZUWEISUNG:
+===================
+Standort: Foundiougne
+Zugewiesen an: Rebecca Nichols
+Abteilung: N/A
+
+AUDIT-INFORMATIONEN:
+==================
+Letztes Audit: None
+Nächstes Audit fällig: {'date': '2025-08-14', 'formatted': '2025-08-14'}
+
+AKTIONEN:
+========
+☐ Asset physisch überprüfen
+☐ Zustand dokumentieren
+☐ Standort bestätigen
+☐ Audit in Snipe-IT durchführen
+
+Link zum Asset: http://localhost:8080/hardware/105
+
+Dieses Ticket wurde automatisch vom Snipe-IT Audit-System erstellt.
